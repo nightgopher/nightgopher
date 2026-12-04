@@ -15,7 +15,7 @@
 
 ## 其他入口
 
-- [技能广场](https://nightgopher.github.io/easy-suite/skills/) — 自研 Agent 技能的发布与安装
-- [Easy Suite 产品官网](https://nightgopher.github.io/easy-suite/) — EasyAgent × EasyGateway 官网与博客
+- [Easy Suite 产品官网](https://hwj123hwj.asia/) — EasyAgent × EasyGateway 官网与博客
+- [技能广场](https://hwj123hwj.asia/skills/) — 自研 Agent 技能的发布与安装
+- [反馈与交流](https://hwj123hwj.asia/feedback/) — Issue 直达与 Agent 学习交流群
 - [go-learning-for-java-dev](https://nightgopher.github.io/go-learning-for-java-dev/) — 面向 Java 开发者的 Go 交互教学
-- [个人站](https://nightgopher.github.io/)
