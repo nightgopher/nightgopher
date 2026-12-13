@@ -1,21 +1,16 @@
-# Hwj
+# 你好，我是 Hwj
 
-把开发中的问题，做成可复用的工具。
+我在做 [EasyAgent](https://github.com/nightgopher/easyagent)，一个用 Go 开发的开源 Agent 工作台。我关心的是，交给 Agent 一件具体的事，最后怎么知道它做对了？
 
-围绕个人 Agent 基础设施持续构建：完成不以文档勾选为准，而以合并、部署与生产环境复测为准。Evidence before status.
+比如修一个偶发的连接问题。可以让 EasyAgent 先从日志里还原断线的过程，再写一个能复现问题的测试。离开电脑后，也能用手机查看进度、审批操作。修复后再跑同一个测试，看看问题是否解决。
 
-## 核心项目（可安装，值守运行中）
+[下载 EasyAgent](https://hwj123hwj.asia/download/) · [使用文档](https://hwj123hwj.asia/docs/) · [技能广场](https://hwj123hwj.asia/skills/) · [反馈问题](https://github.com/nightgopher/easyagent/issues)
 
-| 项目 | 定位 |
-| --- | --- |
-| [EasyAgent](https://github.com/nightgopher/easyagent) | Go 实现的个人 Agent 运行时：会话压缩、工具与技能体系，CLI / 桌面 / 移动端三端入口，SDK 与应用分层，自动更新器保持最新 |
-| [EasyGateway](https://github.com/nightgopher/easygateway) | 统一 OpenAI 兼容 LLM 网关：多模型路由与 fallback、请求归档与可观测；迷你主机 systemd 常驻，健康才切换、失败自动回滚 |
+## 我怎样验证 Agent 的工作
 
-一条链路：多端入口 → Agent 运行时 → 统一网关 → 运行值守 → 经验沉淀。
+- [EasyAgent Evals](https://github.com/nightgopher/easyagent-evals) 用可重复执行的任务和独立验证程序，检查 Agent 交付的结果。
+- [Agent Symbiosis](https://github.com/nightgopher/agent-symbiosis) 记录多人协作时怎样拆分任务、安排人工确认、复用已有能力。
 
-## 其他入口
+## 编程之外
 
-- [Easy Suite 产品官网](https://hwj123hwj.asia/) — EasyAgent × EasyGateway 官网与博客
-- [技能广场](https://hwj123hwj.asia/skills/) — 自研 Agent 技能的发布与安装
-- [反馈与交流](https://hwj123hwj.asia/feedback/) — Issue 直达与 Agent 学习交流群
-- [go-learning-for-java-dev](https://nightgopher.github.io/go-learning-for-java-dev/) — 面向 Java 开发者的 Go 交互教学
+我也喜欢把学习过程做成可以亲手试的东西。你可以在 [考研数学实验室](https://math.hwj123hwj.asia/) 做一次限时练习，在 [Java 转 Go 互动课程](https://nightgopher.github.io/go-learning-for-java-dev/) 对照两种语言的写法，或者看看我用 [Godot](https://github.com/nightgopher/godot-lab) 做的小游戏。
